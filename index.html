@@ -1,135 +1,26 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="The Canadian Golfing Club — a community built around great golf, great trips, and the people you meet along the way." />
-  <title>The Canadian Golfing Club</title>
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Canadian Golfing Club</title>
+<meta name="description" content="A golf club without a golf course. Canadian golf events, trips and community.">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="The Canadian Golfing Club home">
-      <img src="assets/cgc-logo.png" alt="Canadian Golfing Club" />
-    </a>
-    <nav aria-label="Primary navigation">
-      <a href="#about">About</a>
-      <a href="#events">Events</a>
-      <a href="#membership">Membership</a>
-      <a class="nav-cta" href="#join">Join the Club</a>
-    </nav>
-  </header>
-
-  <main id="top">
-    <section class="hero">
-      <div class="hero-overlay"></div>
-      <div class="hero-content wrap">
-        <p class="eyebrow">Golf • Trips • Community • Canada</p>
-        <h1>Golf is better together.</h1>
-        <p class="hero-copy">A Canadian golf community built around unforgettable rounds, great courses, and the people you meet along the way.</p>
-        <div class="hero-actions">
-          <a class="button button-light" href="#join">Join the Club</a>
-          <a class="text-link" href="#about">See what we’re building →</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="intro section" id="about">
-      <div class="wrap split">
-        <div>
-          <p class="eyebrow dark">The Club</p>
-          <h2>More than a tee time.</h2>
-        </div>
-        <div class="intro-copy">
-          <p>The Canadian Golfing Club brings golfers together through events, trips, matches, limited drops, and experiences at some of the best courses in the country.</p>
-          <p>No stuffy clubhouse. No handicap requirement. Just people who love golf and want more reasons to play it.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="feature-band" id="events">
-      <div class="wrap feature-grid">
-        <div class="feature-card feature-main">
-          <span class="kicker">Featured Experience</span>
-          <h2>Camp Black Bear</h2>
-          <p>Cabin vs. cabin. Two days of golf, camp-style competition, and a weekend built around the kind of golf community we want CGC to become.</p>
-          <div class="meta-row">
-            <span>Black Bear Ridge</span>
-            <span>Ontario</span>
-          </div>
-        </div>
-        <div class="feature-card quote-card">
-          <p class="quote">“The best golf trips are the ones you’re still talking about months later.”</p>
-          <span class="kicker">That’s the point.</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="membership">
-      <div class="wrap">
-        <div class="section-heading">
-          <p class="eyebrow dark">Membership</p>
-          <h2>Join now. We’ll build the rest together.</h2>
-          <p>Membership is free. Get first access to what’s next as the club grows.</p>
-        </div>
-
-        <div class="benefit-grid">
-          <article>
-            <span>01</span>
-            <h3>Events & Trips</h3>
-            <p>Early access to Canadian golf weekends, matches, tournaments, and hosted trips.</p>
-          </article>
-          <article>
-            <span>02</span>
-            <h3>Partner Perks</h3>
-            <p>Offers and experiences from golf courses, brands, and partners we actually like.</p>
-          </article>
-          <article>
-            <span>03</span>
-            <h3>Limited Drops</h3>
-            <p>Small-batch apparel collaborations and club gear made with Canadian golf brands.</p>
-          </article>
-          <article>
-            <span>04</span>
-            <h3>The Community</h3>
-            <p>Meet more golfers, find new playing partners, and have more reasons to get out and play.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="join-section" id="join">
-      <div class="wrap join-wrap">
-        <div>
-          <p class="eyebrow">Founding Members</p>
-          <h2>Get in from the beginning.</h2>
-          <p>Join the Canadian Golfing Club for free and be first to hear about new events, trips, partnerships, and drops.</p>
-        </div>
-        <div class="join-card">
-          <a class="button button-light button-full" href="https://canadian-golfing-club.kit.com/join" target="_blank" rel="noopener">Join the Club — Free</a>
-          <p class="fine-print">No spam. Just the good stuff, a few times a year.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap footer-grid">
-      <div>
-        <img class="footer-logo" src="assets/cgc-logo.png" alt="Canadian Golfing Club" />
-        <p>Built for Canadian golfers.</p>
-      </div>
-      <div class="footer-links">
-        <a href="mailto:hello@canadiangolfingclub.ca">hello@canadiangolfingclub.ca</a>
-        <!-- Replace with your Instagram URL -->
-        <a href="https://www.instagram.com/thecanadiangolfingclub" target="_blank" rel="noopener">Instagram</a>
-      </div>
-      <p class="copyright">© <span id="year"></span> The Canadian Golfing Club</p>
-    </div>
-  </footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-</body>
-</html>
+<header class="nav"><a href="#top"><img src="assets/cgc-logo.png" alt="Canadian Golfing Club"></a><nav><a href="#club">The Club</a><a href="#camp">Camp Black Bear</a><a href="#join" class="pill">Join Free</a></nav></header>
+<main id="top">
+<section class="hero">
+  <div class="hero-photo"></div><div class="shade"></div>
+  <div class="hero-copy"><img src="assets/cgc-logo.png" alt="Canadian Golfing Club" class="hero-logo"><p class="eyebrow">EST. IN CANADA · OPEN TO EVERYONE</p><h1>A golf club<br>without a golf course.</h1><p class="lede">Bringing Canadian golfers together through great courses, unforgettable events and the people you meet along the way.</p><a class="button light" href="https://canadian-golfing-club.kit.com/join">JOIN THE CLUB — IT'S FREE</a></div>
+</section>
+<section id="club" class="statement"><p class="eyebrow blue">THIS IS YOUR CLUB</p><h2>No initiation fee.<br>No clubhouse.<br>No handicap requirement.</h2><p>Just golfers who want to play great courses, meet good people and experience more of Canadian golf.</p></section>
+<section class="photo-strip"><img src="assets/camp-community.jpeg" alt="Golfers together at a Canadian Golfing Club event"><img src="assets/camp-lodge.jpeg" alt="Golfers gathering at the lodge"></section>
+<section id="camp" class="camp">
+ <div class="camp-head"><div><p class="eyebrow">HAPPENING THIS WEEKEND</p><h2>Camp Black Bear</h2><p class="camp-sub">Black Bear Ridge · August 2026</p></div><img src="assets/camp-logo.jpeg" alt="Camp Black Bear logo"></div>
+ <div class="camp-grid"><img class="trophy" src="assets/camp-trophy.jpeg" alt="Camp Black Bear trophy celebration"><div class="camp-copy"><h3>Golf camp, grown up.</h3><p>Two days of golf. Cabins full of golfers. Team competition, camp games and a weekend built around the reason this club exists: golf is better together.</p><p class="note">Photos shown are from last year's event.</p></div><img class="building" src="assets/camp-building.jpeg" alt="Black Bear Ridge camp building"></div>
+</section>
+<section class="membership"><p class="eyebrow blue">MEMBERSHIP</p><h2>Join early. Help build the club.</h2><div class="perks"><div><b>01</b><span>Access to CGC events & experiences</span></div><div><b>02</b><span>Curated Canadian golf trips</span></div><div><b>03</b><span>Early access to limited events</span></div><div><b>04</b><span>CGC × brand apparel drops</span></div><div><b>05</b><span>Partner perks & giveaways</span></div><div><b>06</b><span>A growing community of golfers</span></div></div></section>
+<section id="join" class="join"><p class="eyebrow">FOUNDING MEMBERS</p><h2>Get in at the beginning.</h2><p>We're building The Canadian Golfing Club from the ground up. Join free and be part of what comes next.</p><a class="button light" href="https://canadian-golfing-club.kit.com/join">BECOME A MEMBER</a></section>
+</main>
+<footer><img src="assets/cgc-logo.png" alt="Canadian Golfing Club"><div><a href="https://www.instagram.com/thecanadiangolfingclub">Instagram</a><a href="mailto:hello@canadiangolfingclub.ca">hello@canadiangolfingclub.ca</a></div><small>© 2026 The Canadian Golfing Club</small></footer>
+</body></html>
