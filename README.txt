@@ -1,9 +1,8 @@
-CANADIAN GOLFING CLUB — WEBSITE V2
+CANADIAN GOLFING CLUB — WEBSITE V3
 
-Upload index.html, styles.css and the entire assets folder to the root of your existing GitHub cgc repository, replacing the old versions.
-GitHub Pages will redeploy automatically.
+Changes from V2:
+- Removed the Camp Black Bear / “Happening This Weekend” section.
+- Removed Founding Member messaging from the bottom CTA.
+- Replaced the bottom CTA with a simple free membership invitation.
 
-Kit: https://canadian-golfing-club.kit.com/join
-Instagram: https://www.instagram.com/thecanadiangolfingclub
-Theme: heritage navy blue / cream
-Camp Black Bear is presented as happening this weekend; supplied photos are identified as last year's event.
+Upload index.html, styles.css and the assets folder to the root of the existing GitHub cgc repository, replacing the old versions. GitHub Pages will redeploy automatically.
